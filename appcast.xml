@@ -6,6 +6,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>VoxelWall</title>
         <item>
+<title>1.0.47</title>
+<pubDate>Wed, 28 Oct 2026 17:58:44 GMT</pubDate>
+<sparkle:version>55</sparkle:version>
+<sparkle:shortVersionString>1.0.47</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+<description><![CDATA[<h2>VoxelWall 1.0.47</h2>
+<ul>
+  <li>Create your own sound ranges and choose how each wallpaper reacts to your music.</li>
+  <li>Fine-tune the strength of individual actions and preview changes as you edit.</li>
+  <li>Listen to your selected sound range or the full music, then return to the original settings whenever you like.</li>
+  <li>Explore a simpler customization layout with helpful explanations and advanced controls when you need them.</li>
+  <li>Improved download recovery and wallpaper preparation make interruptions easier to recover from.</li>
+  <li>Improved troubleshooting information helps us resolve wallpaper playback issues more effectively.</li>
+</ul>
+]]></description>
+<enclosure url="https://github.com/Eeric6iu/voxelwall-releases/releases/download/v1.0.47-build55/VoxelWall-1.0.47-build55.zip" length="7061443" type="application/octet-stream" sparkle:edSignature="FHYbJz182NnfG6NKqZhpoBl7M5uN1Bh0tbXcNAdhjxcPCRKjcDK3acE6l3igE44PzFSCOB8jIiaeU/ITWfgRCw=="/>
+<voxelwall:download object="releases/VoxelWall-1.0.47-build55.dmg" length="7676928" sha256="184b9a8d49e854a1f51d32fefd9de28298ec62437d13c4b085cd5a91059ea387"/>
+</item>
+<item>
 <title>1.0.46</title>
 <pubDate>Sat, 17 Oct 2026 17:44:17 GMT</pubDate>
 <sparkle:version>54</sparkle:version>
@@ -164,7 +183,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 
 
+
 <!-- sparkle-signatures:
-edSignature: vlqUD9eXhCuTY0yjx/qkbcF24x0nUEmgNUTos1AI7svbeoz/sZOV2GTBXuDkaK3TmpvOvQpkPAj6euZ9T0k2Dw==
-length: 12098
+edSignature: 8Kb/k38iC/CtatnP92D7uPdnoSrOCJo7G+/oBdBcR9Bfy+fitnxcAt+2G9iLFaB/2kiq10XsgpthaQvCYNW4DQ==
+length: 13516
 -->

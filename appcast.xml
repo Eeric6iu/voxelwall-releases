@@ -17,7 +17,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <li>Adjust your music settings, then press Play to see how the wallpaper reacts. The live preview stops when you scroll away.</li>
 </ul>
 ]]></description>
-<enclosure url="https://github.com/Eeric6iu/voxelwall-releases/releases/download/v1.0.48-build56/VoxelWall-1.0.48-build56.zip" length="150710745" type="application/octet-stream" sparkle:edSignature="M5IYp0VY8SNB9jXSKRdZ7Qe4JAlUKvP2nSGwsy4h2zuCEsLNWiTQ6Y0nvJJON77JvffND+lZ00BoYsBbygkpBg=="/>
+<enclosure url="https://media.voxelwall.app/updates/macos/VoxelWall-1.0.48-build56.zip" length="150710745" type="application/octet-stream" sparkle:edSignature="M5IYp0VY8SNB9jXSKRdZ7Qe4JAlUKvP2nSGwsy4h2zuCEsLNWiTQ6Y0nvJJON77JvffND+lZ00BoYsBbygkpBg=="/>
 <voxelwall:download object="releases/VoxelWall-1.0.48-build56.dmg" length="153300964" sha256="767786e6c72517858079900287166a1786f151e88b364891def35b9e1ddaf70b"/>
 </item>
 <item>
@@ -201,6 +201,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 
 <!-- sparkle-signatures:
-edSignature: 2EegApUUGOStED+ifWAb8dXIabYZqeaAS9ignMrWtDgThY4qKFLUByeduYnjLLEDwuqoPVtBazHsPiPXRpbRCQ==
-length: 14603
+edSignature: meWj7Eam/hScmmgCOrQ7lRw8Dis9Im9z8g3teHLyteVAOVOBIiZhUMoGTirUR0XvXFLKOSxvo3B9pO0G+Mn0AQ==
+length: 14564
 -->

@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>VoxelWall</title>
         <item>
+<title>1.0.48</title>
+<pubDate>Sun, 08 Nov 2026 08:27:34 GMT</pubDate>
+<sparkle:version>56</sparkle:version>
+<sparkle:shortVersionString>1.0.48</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul>
+<li>Browse all 51 wallpapers with a cover image and a short video preview, even when you first open the gallery offline.</li>
+<li>Gallery previews can resume automatically if playback stalls.</li>
+<li>Adjust your music settings, then press Play to see how the wallpaper reacts. The live preview stops when you scroll away.</li>
+</ul>
+]]></description>
+<enclosure url="https://github.com/Eeric6iu/voxelwall-releases/releases/download/v1.0.48-build56/VoxelWall-1.0.48-build56.zip" length="150710745" type="application/octet-stream" sparkle:edSignature="M5IYp0VY8SNB9jXSKRdZ7Qe4JAlUKvP2nSGwsy4h2zuCEsLNWiTQ6Y0nvJJON77JvffND+lZ00BoYsBbygkpBg=="/>
+<voxelwall:download object="releases/VoxelWall-1.0.48-build56.dmg" length="153300964" sha256="767786e6c72517858079900287166a1786f151e88b364891def35b9e1ddaf70b"/>
+</item>
+<item>
 <title>1.0.47</title>
 <pubDate>Wed, 28 Oct 2026 17:58:44 GMT</pubDate>
 <sparkle:version>55</sparkle:version>
@@ -184,7 +199,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 
 
+
 <!-- sparkle-signatures:
-edSignature: 8Kb/k38iC/CtatnP92D7uPdnoSrOCJo7G+/oBdBcR9Bfy+fitnxcAt+2G9iLFaB/2kiq10XsgpthaQvCYNW4DQ==
-length: 13516
+edSignature: 2EegApUUGOStED+ifWAb8dXIabYZqeaAS9ignMrWtDgThY4qKFLUByeduYnjLLEDwuqoPVtBazHsPiPXRpbRCQ==
+length: 14603
 -->

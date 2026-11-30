@@ -6,6 +6,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>VoxelWall</title>
         <item>
+<title>1.0.49</title>
+<pubDate>Mon, 30 Nov 2026 10:41:45 GMT</pubDate>
+<sparkle:version>57</sparkle:version>
+<sparkle:channel>private-installer</sparkle:channel>
+<sparkle:shortVersionString>1.0.49</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Deactivating this Mac now confirms when its device slot is free. If your connection drops, VoxelWall resumes the request when you're back online.</p>
+]]></description>
+<enclosure url="https://media.voxelwall.app/updates/macos/VoxelWall-1.0.49-build57.zip" length="150640741" type="application/octet-stream" sparkle:edSignature="MtOf0e+yZJVyWqtZNchU4hBCESQIIkE5b7UvjhsCsXJlGVnLJYlalW7t8xw+ChXyaxV5FwVCpjLQB3zaYAxvDA=="/>
+<voxelwall:download object="releases/VoxelWall-1.0.49-build57.dmg" length="153192896" sha256="6ce600300ca0fb44723713b07c47fd341ee1aa6132db76d7dbfadc27ed288c17"/>
+</item>
+<item>
 <title>1.0.48</title>
 <pubDate>Sun, 08 Nov 2026 08:27:34 GMT</pubDate>
 <sparkle:version>56</sparkle:version>
@@ -200,7 +212,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 
 
+
 <!-- sparkle-signatures:
-edSignature: meWj7Eam/hScmmgCOrQ7lRw8Dis9Im9z8g3teHLyteVAOVOBIiZhUMoGTirUR0XvXFLKOSxvo3B9pO0G+Mn0AQ==
-length: 14564
+edSignature: NqREm0K+KxYhbtse+DZdvZT7D5riSY95ZwJBPlVkFXGcZWWU/xhM0xOGW8DyYGVYOIlqBZdVmmzS5xGZidOfDQ==
+length: 15479
 -->

@@ -16,7 +16,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <description><![CDATA[<ul>
 <li>Fixed a wallpaper extension issue that could prevent the desktop wallpaper from appearing after Apply.</li>
 <li>Refined music interaction across 21 existing wallpapers, including Voxel Spiral and Celestial Orbit.</li>
-<li>Updated the Account view to show the current device slot count.</li>
+<li>Refined the wallpaper gallery appearance and account status badge.</li>
 <li>Compatible versions can download and install updates using the activation already on this Mac.</li>
 </ul>
 <p>If you see Learn More, open it to download the Mac installer using your existing purchase. Replace VoxelWall in Applications to finish updating.</p>
@@ -235,6 +235,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 
 <!-- sparkle-signatures:
-edSignature: HAcAJyLoUVJ9peXYIWwkySI7UI8MCZtOXHcJlR34wdJgzmxmFeIFMyOXmL+CHsHX2PaBRvT+C7JX8XvmydiEBg==
-length: 17134
+edSignature: uilotcL+3Dvy5TjnSmKMDYRVUgbO3Yqc7CeYTdKSUTHZDOg5SlUGB4GVs/on2BsHebFxqBmR26laZP1XCfiPCg==
+length: 17137
 -->

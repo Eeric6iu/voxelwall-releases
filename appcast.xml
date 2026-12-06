@@ -6,6 +6,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>VoxelWall</title>
         <item>
+<title>1.5.1</title>
+<pubDate>Sun, 06 Dec 2026 20:15:26 GMT</pubDate>
+<sparkle:version>60</sparkle:version>
+<sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+<link>https://voxelwall.app/dashboard/download</link>
+<sparkle:informationalUpdate><sparkle:belowVersion>58</sparkle:belowVersion></sparkle:informationalUpdate>
+<description><![CDATA[<ul>
+<li>Fixed a wallpaper extension issue that could prevent the desktop wallpaper from appearing after Apply.</li>
+<li>Refined music interaction across 21 existing wallpapers, including Voxel Spiral and Celestial Orbit.</li>
+<li>Updated the Account view to show the current device slot count.</li>
+<li>Compatible versions can download and install updates using the activation already on this Mac.</li>
+</ul>
+<p>If you see Learn More, open it to download the Mac installer using your existing purchase. Replace VoxelWall in Applications to finish updating.</p>
+]]></description>
+<enclosure url="https://voxelwall-api.voxelwall.workers.dev/api/wall/updates/mac/archive?build=60" length="155939017" type="application/octet-stream" sparkle:edSignature="udJfP7IfW+7DuQlfmjFLYtVCLc702seshZ6dl4lsR9nsyA48CdCzfh3HyylXGDvdCHXKciw6hl8yURPcSewXCQ==" sparkle:os="macos"/>
+<voxelwall:updateArchive object="apps/voxelwall/mac/updates/1.5.1/build60/VoxelWall-1.5.1-build60.zip" sha256="2550c19a2b2e18a64619ff5a5ddbd5c39e99685c7aadcfbafeec3615dd25ed48"/>
+<voxelwall:download object="releases/VoxelWall-1.5.1-build60.dmg" length="158573136" sha256="92004279d729fa825acc8c0b3ad2667bc0103c2d3589746898a489cf720c8129"/>
+</item>
+<item>
 <title>1.0.49</title>
 <pubDate>Mon, 30 Nov 2026 10:41:45 GMT</pubDate>
 <sparkle:version>57</sparkle:version>
@@ -215,6 +235,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 
 <!-- sparkle-signatures:
-edSignature: 4q9SYmRwzEdBNkdGkG8xoddZBHPndmEq5k7l2NA+b345+KMRa59e7xZ5VvYb6c7ks8x7x0UxPBwmaE2L7nDEBA==
-length: 15497
+edSignature: HAcAJyLoUVJ9peXYIWwkySI7UI8MCZtOXHcJlR34wdJgzmxmFeIFMyOXmL+CHsHX2PaBRvT+C7JX8XvmydiEBg==
+length: 17134
 -->

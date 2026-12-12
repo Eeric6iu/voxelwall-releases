@@ -6,6 +6,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>VoxelWall</title>
         <item>
+<title>1.6.0</title>
+<pubDate>Sat, 12 Dec 2026 01:56:11 GMT</pubDate>
+<sparkle:version>63</sparkle:version>
+<sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+<link>https://voxelwall.app/dashboard/download</link>
+<sparkle:informationalUpdate><sparkle:belowVersion>58</sparkle:belowVersion></sparkle:informationalUpdate>
+<description><![CDATA[<ul>
+<li>Seventeen new wallpapers: Neon Backlight, Redline Burnout, Christmas Snow Globe, Jet Vapor, Midnight Burn, Cinder Rider, Meteor Descent, Sunshaft Shoal, Lenticular Tide, Digit Ripple, Ember Veil, Velvet Dice, Keycap Array, Ivory Keyboard, Disco Pulse, Brass Armillary and Emerald Beacon.</li>
+<li>A redesigned Home: your wallpaper fills the first screen and its colors carry through the app.</li>
+<li>Pin up to 12 Highlights and reorder them by dragging.</li>
+<li>New wallpapers are now marked in the gallery.</li>
+<li>Clearer music settings, with a one-click Reset to defaults.</li>
+<li>Smoother edges and better performance on demanding wallpapers.</li>
+<li>Refined visuals and music response for existing wallpapers, including White Velocity, Ridge Wall, Chromatic Starwell and Glacial Starwell.</li>
+</ul>
+<p>If you see Learn More, open it to download the Mac installer using your existing purchase. Replace VoxelWall in Applications to finish updating.</p>
+]]></description>
+<enclosure url="https://voxelwall-api.voxelwall.workers.dev/api/wall/updates/mac/archive?build=63" length="170023652" type="application/octet-stream" sparkle:edSignature="QAW0FPbIxSgXUXMfNeTbcimEm+wqUHFYgwMMXtDeVXKXMzyfMg9U5x1azHanJ243oTnyEx9QY/k8M1KR27ikAg==" sparkle:os="macos"/>
+<voxelwall:updateArchive object="apps/voxelwall/mac/updates/1.6.0/build63/VoxelWall-1.6.0-build63.zip" sha256="b5a1f4f30a74bcfe4d46b81d6009ddd0816206372c4accf55e65bd2f42f565fa"/>
+<voxelwall:download object="releases/VoxelWall-1.6.0-build63.dmg" length="173075661" sha256="939aadd8eb9d46efd3f4d990e9972b5d96498b05c6345fa970c9785da09e42ae"/>
+</item>
+<item>
 <title>1.5.1</title>
 <pubDate>Sun, 06 Dec 2026 20:15:26 GMT</pubDate>
 <sparkle:version>60</sparkle:version>
@@ -235,6 +258,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 
 <!-- sparkle-signatures:
-edSignature: uilotcL+3Dvy5TjnSmKMDYRVUgbO3Yqc7CeYTdKSUTHZDOg5SlUGB4GVs/on2BsHebFxqBmR26laZP1XCfiPCg==
-length: 17137
+edSignature: hYNKadbTgsXJxiQMZpD0OlTdx2qJKu0cF2Xs2PUYrbgOfXuxA45Xo4fOYjUhfuuzb0iS4DEBiSlPlBnu6rW/CA==
+length: 19183
 -->
